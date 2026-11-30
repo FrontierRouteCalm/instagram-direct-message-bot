@@ -8,11 +8,11 @@
 
 <br/><br/>
 
-<a href="https://share.google/2MEsPB0ELs98nu95s"><img src="https://img.shields.io/badge/%E2%9C%A8_GET_THE_BOT-15B8B2?style=for-the-badge&logo=instagram&logoColor=white&labelColor=104653" height="49" alt="Get the bot" /></a>
+<a href="https://share.google/FRMXwHI8BYpheSryN"><img src="https://img.shields.io/badge/%E2%9C%A8_GET_THE_BOT-15B8B2?style=for-the-badge&logo=instagram&logoColor=white&labelColor=104653" height="49" alt="Get the bot" /></a>
 &nbsp;
-<a href="https://share.google/2MEsPB0ELs98nu95s"><img src="https://img.shields.io/badge/%F0%9F%93%A8_EXPLORE_DM_TOOLS-F4B35D?style=for-the-badge&logo=messenger&logoColor=141B32&labelColor=9C6229" height="49" alt="Explore DM tools" /></a>
+<a href="https://share.google/FRMXwHI8BYpheSryN"><img src="https://img.shields.io/badge/%F0%9F%93%A8_EXPLORE_DM_TOOLS-F4B35D?style=for-the-badge&logo=messenger&logoColor=141B32&labelColor=9C6229" height="49" alt="Explore DM tools" /></a>
 &nbsp;
-<a href="https://share.google/2MEsPB0ELs98nu95s"><img src="https://img.shields.io/badge/%F0%9F%9A%80_START_NOW-7C8EFF?style=for-the-badge&logo=rocket&logoColor=white&labelColor=373E82" height="49" alt="Start now" /></a>
+<a href="https://share.google/FRMXwHI8BYpheSryN"><img src="https://img.shields.io/badge/%F0%9F%9A%80_START_NOW-7C8EFF?style=for-the-badge&logo=rocket&logoColor=white&labelColor=373E82" height="49" alt="Start now" /></a>
 
 <br/><br/>
 
